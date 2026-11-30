@@ -1,6 +1,6 @@
 # [Text Styler API](https://apiverve.com/marketplace/textstyler?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Text Styler converts plain text into styled text formats like bubble letters, strikethrough, typewriter, and vaporwave. Submit your string with a chosen style to receive the formatted text output.
+Text Styler converts plain text into styled text formats like bold, italic, script, fraktur, double-struck, bubble letters, strikethrough, typewriter, and vaporwave. Submit your string with a chosen style to receive the formatted text output.
 
 The Text Styler API provides a simple, reliable way to integrate text styler functionality into your applications. Built for developers who need production-ready text styler capabilities without the complexity of building from scratch.
 
