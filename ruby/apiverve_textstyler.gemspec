@@ -2,12 +2,12 @@
 
 Gem::Specification.new do |spec|
   spec.name          = "apiverve_textstyler"
-  spec.version       = "1.2.6"
+  spec.version       = "1.2.7"
   spec.authors       = ["APIVerve"]
   spec.email         = ["hello@apiverve.com"]
 
   spec.summary       = "Text Styler API - Ruby Client"
-  spec.description   = "Text Styler converts plain text into styled text formats like bubble letters, strikethrough, typewriter, and vaporwave. Submit your string with a chosen style to receive the formatted text output."
+  spec.description   = "Text Styler converts plain text into styled text formats like bold, italic, script, fraktur, double-struck, bubble letters, strikethrough, typewriter, and vaporwave. Submit your string with a chosen style to receive the formatted text output."
   spec.homepage      = "https://apiverve.com/marketplace/textstyler?utm_source=ruby&utm_medium=referral&utm_content=homepage"
   spec.license       = "MIT"
   spec.required_ruby_version = ">= 2.7.0"
