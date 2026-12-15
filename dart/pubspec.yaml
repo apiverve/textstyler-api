@@ -1,6 +1,6 @@
 name: apiverve_textstyler
 description: "Text Styler converts plain text into styled text formats like bold, italic, script, fraktur, double-struck, bubble letters, strikethrough, typewriter, and vaporwave. Submit your string with a chosen style to receive the formatted text output."
-version: 1.2.7
+version: 1.2.8
 homepage: https://apiverve.com/marketplace/textstyler?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/textstyler-api/tree/main/dart
 
